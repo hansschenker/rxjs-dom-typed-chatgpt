@@ -1,0 +1,19 @@
+{
+  "name": "rxjs-dom-typed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tcb:gen": "ts-node tools/cli.ts src dist/tcb",
+    "tcb:check": "ts-node tools/tcb-check.ts dist/tcb",
+    "typecheck": "pnpm tcb:gen && pnpm tcb:check",
+    "typecheck:watch": "node tools/tcb-watch.mjs"
+  },
+  "dependencies": {
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
